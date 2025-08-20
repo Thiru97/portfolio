@@ -1,0 +1,363 @@
+/* Font import */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+/* Css General reset */
+*,
+::before,
+::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Variables */
+:root {
+  --color-white: white;
+  --color-black: black;
+  --color-light-black: rgb(53, 53, 53);
+  --color-grey: rgb(85, 85, 85);
+  --color-light-grey: rgb(163, 163, 163);
+}
+html,
+body {
+  height: 100%;
+  line-height: 1.5 rem;
+  font-family: poppins, sans-serif;
+  scroll-behavior: smooth;
+}
+p {
+  color: var(--color-grey);
+}
+a {
+  color: var(--color-black);
+  text-decoration: none;
+  transition: all 300ms ease;
+}
+li {
+  list-style: none;
+}
+img {
+  width: 100%;
+}
+input,
+button,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.5rem;
+  padding: 1.2rem;
+  margin-top: 1rem;
+}
+.navbar-logo {
+  font-size: 1.5rem;
+  color: var(--color-black);
+  cursor: pointer;
+}
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-menu li a {
+  padding: 0.5rem 1rem;
+  margin: 0 0.5rem;
+}
+
+.navbar-menu li a:hover {
+  color: var(--color-grey);
+  text-decoration: underline;
+  text-underline-offset: 1rem;
+  text-decoration-color: var(--color-light-grey);
+}
+/* Hero Section */
+.hero {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  padding: 2rem;
+  margin: 2rem;
+}
+.hero-image {
+  width: 50%;
+  padding: 1rem;
+  margin: 2rem;
+}
+.hero-image img {
+  height: 350px;
+  width: 400px;
+  border-radius: 50%;
+}
+.hero-content {
+  width: 50%;
+  text-align: center;
+  padding: 3rem;
+}
+.hero-content p {
+  font-size: 1rem;
+  font-weight: 600;
+}
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 600;
+}
+.hero-content h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  color: var(--color-grey);
+}
+.hero-content h3 {
+  font-size: 1.25rem;
+  color: var(--color-light-black);
+}
+.hero-icons {
+  padding: 1rem;
+  margin: 1rem;
+}
+.hero-icons i {
+  font-size: 2rem;
+  margin: 0 0.5rem;
+}
+.hero-end {
+  text-align: center;
+  padding: 3rem;
+  margin: 3rem;
+}
+.hero-end p {
+  font-size: 1.25rem;
+  color: var(--color-grey);
+}
+.hero-end h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+/* About Section */
+.about {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 6rem;
+  padding: 3rem;
+  margin: 3rem;
+}
+.about-image img {
+  height: 400px;
+  width: 400px;
+  border-radius: 4rem;
+}
+.about-content {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+}
+.about-cards {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  gap: 2rem;
+  margin: 2rem;
+}
+.about-experience,
+.about-education {
+  text-align: center;
+  height: 150px;
+  width: 300px;
+  border: 1px solid var(--color-grey);
+  border-radius: 2rem;
+  padding: 1rem;
+}
+.about-end {
+  text-align: center;
+  padding: 2rem;
+  margin: 2rem;
+}
+.about-end p {
+  font-size: 1.25rem;
+  color: var(--color-grey);
+}
+.about-end h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+/* Skill Section */
+.skills {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+  margin: 2rem;
+}
+.skills-card {
+  width: 50%;
+  height: 30rem;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--color-grey);
+  border-radius: 2rem;
+  padding: 1rem;
+}
+.skills-card-title {
+  text-align: center;
+}
+.skills-card h3,
+.skills-card-title {
+  color: var(--color-black);
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.skills-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.skill {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+}
+.skill i {
+  font-size: 2rem;
+}
+.skills-end {
+  text-align: center;
+  padding: 1.5rem;
+  margin: 1.5rem;
+}
+.skills-end p {
+  font-size: 1.25rem;
+  color: var(--color-grey);
+}
+.skills-end h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+/* Project Section */
+.projects {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  margin: 1rem;
+}
+.project-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 500px;
+  width: 400px;
+  border: 1px solid var(--color-grey);
+  border-radius: 2rem;
+  padding: 1rem;
+  margin: 1rem;
+}
+.project-card h3 {
+  margin-bottom: 1rem;
+}
+.projects-card img {
+  width: 100%;
+  height: 220px;
+  margin-bottom: 1rem;
+}
+.project-card p {
+  margin: 1rem 0;
+}
+.project-card a {
+  text-align: center;
+}
+.projects-end {
+  text-align: center;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+.projects-end p {
+  font-size: 1.25rem;
+  color: var(--color-grey);
+}
+.projects-end h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+/* Contact section */
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.contact p {
+  text-align: center;
+  font-size: 1.5rem;
+  padding: 1rem;
+  margin: 1rem;
+}
+.contact-info {
+  text-align: center;
+  width: 500px;
+  border: 1px solid var(--color-grey);
+  border-radius: 2rem;
+  padding: 1rem;
+  margin-bottom: 5rem;
+}
+.contact-info a {
+  cursor: pointer;
+  margin: 0 0.5rem;
+}
+/* footer section */
+footer {
+  text-align: center;
+  padding: 3rem;
+  margin: 1rem;
+}
+/* Utilities */
+/* Buttons */
+.btn {
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-overflow: none;
+  padding: 1rem;
+  margin: 0 0.5rem;
+  width: 10rem;
+  border: 0.1rem solid var(--color-light-black);
+  border-radius: 2rem;
+  cursor: pointer;
+  transition: all 300ms ease;
+}
+
+.btn-light {
+  background-color: var(--color-light-white);
+  color: var(--color-black);
+}
+.btn-dark {
+  background-color: var(--color-grey);
+  color: var(--color-white);
+}
+
+.btn-light:hover {
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+.btn-dark:hover {
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
